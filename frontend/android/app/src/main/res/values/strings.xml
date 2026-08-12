@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Personal Assistant</string>
+    <string name="title_activity_main">Personal Assistant</string>
+    <string name="package_name">com.personalassistant.app</string>
+    <string name="custom_url_scheme">com.personalassistant.app</string>
+</resources>

@@ -1,0 +1,14 @@
+# 依赖与构建产物
+node_modules
+dist
+.DS_Store
+*.log
+install*.log
+
+# Capacitor / Android 构建产物（android/ 目录本身需提交，以下忽略）
+android/.gradle
+android/app/build
+android/capacitor-cordova-android-plugins/build
+android/local.properties
+*.keystore
+.capacitor
