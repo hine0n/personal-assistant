@@ -29,3 +29,6 @@ backend/_verify_ma.py
 .DS_Store
 *.log
 .idea/
+
+# ===== 本地备份（仅本地留底，不推送）=====
+README.dev-backup.md
